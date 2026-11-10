@@ -1,0 +1,161 @@
+header {
+    font-family: "UnifrakturCook", "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    line-height: 1;
+    text-align: center;
+}
+
+table {
+    border-radius: 18px;
+    width: 50%;
+    border-collapse: collapse;
+    text-align: center;
+    border: 4px solid #6B607A;
+}
+
+.center {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+th,
+td {
+    border: 4px solid #6B607A;
+    padding: 10px;
+    text-align: left;
+}
+
+thead th {
+    background-color: #25212A;
+    color: #25212A;
+    text-transform: uppercase;
+    font-weight: 7000;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #25212A;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #25212A;
+}
+
+caption {
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+nav a {
+    display: inline-block;
+    color: #E9D9BC;
+    transition: color 0.5s ease;
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 3px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #E6600D;
+    background-color: #6B607A;
+}
+
+
+nav a.active {
+    text-decoration: underline;
+    text-decoration-color: #E9D9BC;
+    color: #E9D9BC;
+}
+
+main {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #25212A;
+    color: #E9D9BC;
+    padding: 30px;
+    line-height: 1.6;
+    text-align: center;
+    line-height: 1.8;
+    font-size: 18px;
+    font-weight: 400;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #E6600D;
+    text-align: center;
+}
+
+h2 {
+    color: #EA760A;
+    text-align: center;
+}
+
+p {
+    line-height: 1.8;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+
+}
+
+ul,
+ol {
+    display: table;
+    margin: 0 auto;
+    padding-left: 25px;
+    text-align: left;
+}
+
+li {
+    padding: 5px 0;
+}
+
+footer {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #1b1915;
+    color: #E9D9BC;
+    line-height: 2;
+    margin: 0;
+    padding: 20;
+}
+
+
+/* Unvisited link */
+a:link {
+    color: #F09706;
+    text-decoration: none;
+}
+
+/* Visited link */
+a:visited {
+    color: #F09706;
+    text-decoration: none;
+}
+
+/* Mouse over link */
+a:hover {
+    color: #E3500F;
+    text-decoration: underline;
+}
+
+/* Selected link */
+a:active {
+    color: rgba(0, 0, 0, 1.0);
+    text-decoration: underline;
+}
+
+:root {
+    --color-1: #000000;
+    --color-2: #1D1D1D;
+    --color-3: #DE3612;
+    --color-4: #E3500F;
+    --color-5: #5D5D5D;
+    --color-6: #E6600D;
+    --color-7: #EA760A;
+    --color-8: #EC8508;
+    --color-9: #F09706;
+    --color-10: #F3AB03;
+    --color-11: #F5B802;
+    --color-12: #FFFFFF;
+}
