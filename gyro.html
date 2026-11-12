@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Gyroscope Detection</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 50px;
+    }
+
+    .has-gyro {
+      background-color: #c8f7c5;
+      /* green background if gyro detected */
+    }
+
+    .no-gyro {
+      background-color: #f7c5c5;
+      /* red background if no gyro */
+    }
+  </style>
+</head>
+
+<body>
+  <h1 id="status">Checking for gyroscope...</h1>
+
+  <script>
+    (function () {
+      let gyroDetected = false;
+
+      // Listen for device motion events
+      window.addEventListener('devicemotion', function (event) {
+        if (event.rotationRate &&
+          (event.rotationRate.alpha !== null ||
+            event.rotationRate.beta !== null ||
+            event.rotationRate.gamma !== null)) {
+          gyroDetected = true;
+          document.body.classList.add('has-gyro');
+          document.getElementById('status').textContent = "Gyroscope detected ✅";
+        } else {
+          document.body.classList.add('no-gyro');
+          document.getElementById('status').textContent = "No gyroscope detected ❌";
+        }
+      });
+
+      // Fallback: if no event after 2 seconds, assume no gyro
+      setTimeout(function () {
+        if (!gyroDetected) {
+          document.body.classList.add('no-gyro');
+          document.getElementById('status').textContent = "No gyroscope detected ❌";
+        }
+      }, 2000);
+    })();
+  </script>
+</body>
+
+</html>
