@@ -1,13 +1,12 @@
-console.log("js ist geladen!");
-const text = document.getElementById('trink');
-const range = 16;
+const text_spiel = document.getElementById('trink');
+const range_spiel = 16;
 
 function updateShadow(event) {
-    const x = Math.round(event.pageX * range / window.innerWidth) - range / 4;
-    const y = Math.round(event.pageY * range / window.innerHeight) - range / 4;
-    gsap.to(text, {
-        '--x': x,
-        '--y': y,
+    const xx = Math.round(event.pageX * range_spiel / window.innerWidth) - range_spiel / 4;
+    const yy = Math.round(event.pageY * range_spiel / window.innerHeight) - range_spiel / 4;
+    gsap.to(text_spiel, {
+        '--xx': xx,
+        '--yy': yy,
     });
 }
 

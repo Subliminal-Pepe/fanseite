@@ -1,33 +1,7 @@
-<!DOCTYPE html>
-<html lang="de">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
-    <link rel="icon" type="image/x-icon" href="/imgs/favicon.svg">
-    <title>Spezifische fanseite</title>
-</head>
-
-<main>
-    <header>
-        <a href="imgs/Spezi_logo.svg" target="_blank">
-            <img src="imgs/Spezi_logo.svg" alt="Spezi Original Logo" width="300">
-        </a> <br>
-        <small><br>
-            <a href="https://de.wikipedia.org/wiki/Spezi_(Getr%C3%A4nk)#/media/Datei:Spezi_logo.svg">Bild Quelle:
-                Wikipedia</a><br>
-        </small> <br>
-        <nav>
-            <a href="index.html">Willkomen</a>
-            <a href="TRINK.html">Trink Spezi</a>
-            <a href="home.html" class="active">Start</a>
-            <a href="top_spezis.html">Top 5</a>
-            <a href="geschichte.html">Die Geschichte</a>
-        </nav>
-    </header>
-
+<?php
+$titel = "Home";
+include "header.php";
+?>
     <section class="start.page_spezi_details">
         <h1>Das Besondere an Spezi</h1>
 
