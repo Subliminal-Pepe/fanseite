@@ -22,12 +22,4 @@ include "header.php";
     </section>
 </main>
 </body>
-
-<footer>
-    <small>
-        <p>&copy; 2026 Milo – Spezifisch seit 1956</p>
-        <a href="kontakt.html">Kontakt</a>
-    </small>
-</footer>
-
-</html>
+<?php include "footer.php"; ?>
