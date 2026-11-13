@@ -1,6 +1,6 @@
-<?php
+<!-- <?php
 $titel = "Kontakt";
-include "extras.php"; ?>
+include "extras.php"; ?> -->
 <body>
     <?php
     // Set timezone

@@ -45,7 +45,7 @@ $titel = "Extras";
     <main>
         <h1>Hier ist die Tür!</h1>
 
-        <button class="leave-now" onclick="window.location.href='home.php'">
+        <button class="leave-now" id="leave-now" onclick="window.location.href='home.php'">
             Home
         </button>
 

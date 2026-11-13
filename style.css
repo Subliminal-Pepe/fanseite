@@ -359,10 +359,6 @@ nav a.active {
 
 /* Main content */
 
-body {
-    background-color: red !important;
-}
-
 main {
     background-color: var(--background);
     color: var(--paragraph);
@@ -380,6 +376,40 @@ main {
     color: var(--spezi-gold);
 }
 
+@keyframes blink {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+}
+
+/* #leave-now {
+    animation: blink 0.1s infinite;
+
+}
+
+.leave-now-bkink {
+    animation: blink-animation 1s steps(5, start) infinite;
+    -webkit-animation: blink-animation 1s steps(5, start) infinite;
+} */
+
+@keyframes blink-animation {
+    to {
+        opacity: 0;
+    }
+}
+
+@-webkit-keyframes blink-animation {
+    to {
+        opacity: 0;
+    }
+}
+
 .leave-now {
     background-color: var(--analogous-2);
     border-radius: 4px;
@@ -390,6 +420,7 @@ main {
     font-weight: 700;
     padding: 12px 30px;
     transition: opacity 0.3s ease;
+    animation: blink;
 }
 
 .leave-now:hover {
