@@ -1,6 +1,6 @@
 <?php
 $titel = "Willkomen";
-include "header.php";
+include "welcome_header.php";
 ?>
     <main>
         <h1>

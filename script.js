@@ -11,23 +11,28 @@ const fakten = [
 const faktText = document.getElementById("fakt");
 const faktButton = document.getElementById("fakt-button");
 
-faktButton.addEventListener("click", function () {
-    // Zufallszahl von 0 bis (Anzahl Fakten - 1)
-    const zufall = Math.floor(Math.random() * fakten.length);
-    faktText.textContent = fakten[zufall];
-});
-
-
-const text = document.getElementById('trink');
-const range = 16;
-
-function updateShadow(event) {
-    const x = Math.round(event.pageX * range / window.innerWidth) - range / 2;
-    const y = Math.round(event.pageY * range / window.innerHeight) - range / 2;
-    gsap.to(text, {
-        '--x': x,
-        '--y': y,
+if (faktText && faktButton) {
+    faktButton.addEventListener("click", function () {
+        const zufall = Math.floor(Math.random() * fakten.length);
+        faktText.textContent = fakten[zufall];
     });
 }
 
-document.body.addEventListener('mousemove', updateShadow);
+
+const text = document.getElementById("trink");
+const range = 16;
+
+function updateShadow(event) {
+    if (!text || typeof gsap === "undefined") return;
+
+    const x = Math.round((event.pageX * range) / window.innerWidth - range / 2);
+    const y = Math.round((event.pageY * range) / window.innerHeight - range / 2);
+
+    gsap.to(text, {
+        "--x": x,
+        "--y": y,
+        duration: 0.4
+    });
+}
+
+document.body.addEventListener("mousemove", updateShadow);

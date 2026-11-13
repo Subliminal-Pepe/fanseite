@@ -6,6 +6,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="script.js" defer></script>
     <script src="script.js" defer></script>
     <link rel="icon" type="image/x-icon" href="/imgs/favicon.svg">
     <title><?php echo $titel; ?> – Spezifische website</title>
@@ -13,7 +15,7 @@
 
 <body>
     <header>
-        <section class="hero">
+        <section>
             <h1 class="hero-titel">Willkomen auf einer Spezifischen Website </h1>
         </section>
         <nav>
