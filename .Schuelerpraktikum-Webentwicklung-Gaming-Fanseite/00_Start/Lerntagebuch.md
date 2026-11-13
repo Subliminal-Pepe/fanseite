@@ -73,19 +73,27 @@
 
 **Das habe ich heute gelernt:**
 
--
+- Das JS unfassbar simpel ist
 
 **Das war schwierig:**
 
--
+-  JavaScript
 
 **Das fand ich am interessantesten:**
 
--
+- Das designen mit JS
 
 **Antworten auf Recherche-Aufgaben:**
 
--
+- -> Damals als Computer noch große Kästen waren und man Kabel physisch umgesteckt hat um etwas zu machen passiertes es manchmal das Insekten in die Maschine krabbelten weil diese warm war, und somit auch dinge kurzgeschlossen haben
+- ->Ja
+
+### Notas
+
+#### **[[01_JavaScript_Grundlagen]]**
+	age = 17
+	age + 10
+		   27
 
 ---
 
@@ -93,19 +101,29 @@
 
 **Das habe ich heute gelernt:**
 
--
+- Das php echt cool is aber dinge auch Kompliziert macht 
 
 **Das war schwierig:**
 
--
+-  SQL
 
 **Das fand ich am interessantesten:**
 
--
+- Immer noch eher php
 
 **Antworten auf Recherche-Aufgaben:**
 
--
+- Der Entwickler von MariaDB ist Michael Widenius.
+#### Notas
+
+| Marke        | Sweetness | Fruitiness | Natural Taste | Kohlensäuer | PLV | Packaging |
+| ------------ | --------- | ---------- | ------------- | ----------- | --- | --------- |
+| Paulaner     | 3.8       | 3.3        | 2.3           | 4.3         | 5   | 7         |
+| Krombacher   | 3.0       | 3.5        | 4.0           | 4.0         | 7   | 7         |
+| Paderborner  | 3.0       | 2.7        | 2.3           | 4.0         | 7   | 7         |
+| SInalco      | 3.0       | 5.0        | 3.0           | 2.0         | 9   | 3         |
+| Gerolsteiner | 3.0       | 2.0        | 2.0           | 3.0         |     |           |
+| Vita         | 8         | 10         | 10            | 10          | 10  | 10        |
 
 ---
 

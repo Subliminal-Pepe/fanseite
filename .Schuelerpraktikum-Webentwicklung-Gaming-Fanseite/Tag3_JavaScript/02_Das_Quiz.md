@@ -228,7 +228,9 @@ Speichere die beste Punktzahl im Browser, sodass sie auch nach dem Neuladen noch
 ## 🔎 Recherche
 
 - **R3.4** Am Ende des Quiz steht die Punktzahl in einer JavaScript-Variable. Könnte ein Spieler **schummeln** und sich selbst 1000 Punkte geben? Probiere es in der Konsole aus! Was bedeutet das für eine Highscore-Liste? Merke dir die Antwort für Tag 5.
+	-> Ja
 - **R3.5** Was ist ein **Bug**? Woher kommt der Begriff angeblich (Stichwort: Grace Hopper, Motte)?
+	-> Damals als Computer noch große Kästen waren und man Kabel physisch umgesteckt hat um etwas zu machen passiertes es manchmal das Insekten in die Maschine krabbelten weil diese warm war, und somit auch dinge kurzgeschlossen haben
 
 ---
 
