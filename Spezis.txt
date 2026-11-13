@@ -93,3 +93,16 @@ spezidb.de
 Damit hast du schon über 50 verschiedene Cola-Orange-Mischungen\!
 
 Ich kann dir auch eine noch größere Liste mit 100+ Cola-Orange-Marken zusammenstellen, inklusive kleiner regionaler Brauereien und Eigenmarken von Supermärkten.
+
+
+
+| Marke        | Sweetness | Fruitiness | Natural Taste | Kohlensäuer | PLV | Packaging |
+| ------------ | --------- | ---------- | ------------- | ----------- | --- | --------- |
+| Paulaner     | 3.8       | 3.3        | 2.3           | 4.3         | 5   | 7         |
+| Krombacher   | 3.0       | 3.5        | 4.0           | 4.0         | 7   | 7         |
+| Paderborner  | 3.0       | 2.7        | 2.3           | 4.0         | 7   | 7         |
+| SInalco      | 3.0       | 5.0        | 3.0           | 2.0         | 9   | 3         |
+| Gerolsteiner | 3.0       | 2.0        | 2.0           | 3.0         |     |           |
+| Vita         | 8         | 10         | 10            | 10          | 10  | 10        |
+
+spezidb.de
