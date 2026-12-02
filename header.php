@@ -18,9 +18,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
-    <!-- <script src="trink.js"></script> -->
-    <!-- <script src="https://cdn.jsdelivr.net/npm/gsap@3.13/dist/gsap.min.js"></script> -->
-    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13/dist/gsap.min.js" defer></script>
+    <script src="script.js" defer></script>
     <link rel="icon" type="image/x-icon" href="/imgs/favicon.svg">
     <title><?php echo $titel; ?> – Spezifische website</title>
 </head>
