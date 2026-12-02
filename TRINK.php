@@ -22,4 +22,4 @@ include "header.php";
     </section>
 </main>
 </body>
-<?php include "footer.php"; 
+<?php include "footer.php"; ?>

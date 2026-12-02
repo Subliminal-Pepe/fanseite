@@ -1,10 +1,6 @@
-
-<!DOCTYPE html>
-<html lang="de">
-<head>
-    <meta charset="UTF-8">
-    <title>Mein erstes PHP</title>
-</head>
+<!-- <?php
+$titel = "Kontakt";
+include "extras.php"; ?> -->
 <body>
     <?php
     // Set timezone
@@ -30,4 +26,4 @@
     <p>Heute ist der <?php echo date("d.m.Y"); ?>.</p>
     <p>Es ist <?php echo date("H:i"); ?> Uhr.</p>
 </body>
-</html>
+<?php include "footer.php"; ?>

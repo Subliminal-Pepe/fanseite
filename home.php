@@ -17,35 +17,4 @@ include "header.php";
             <a href="https://de.wikipedia.org/wiki/Spezi_(Getr%C3%A4nk)">Quelle: Wikipedia</a>
         </small>
     </section>
-    <section class="home_unsorted.list">
-        <h2>Die unterschide zwischen denn Spezifischen Spezis</h2>
-
-        <ul>
-            <li>Branding</li>
-            <li>Kohlen säure</li>
-            <li>Branding</li>
-            <li>Zucker gehalt</li>
-            <li>Koffein gehalt</li>
-        </ul>
-
-    </section>
-    <section class="home_sorted.list">
-        <h2>Warun man spezi süchtig sein sollte die Fakten</h2>
-
-        <ol>
-            <li>Spezi</li>
-            <li>Fandom</li>
-            <li>Spezi</li>
-            <li>Legger</li>
-        </ol>
-    </section>
-</main>
-
-<footer>
-    <small>
-        <p>&copy; 2026 Milo – Spezifisch seit 1956</p>
-        <a href="kontakt.html">Kontakt</a>
-    </small>
-</footer>
-
-</html>
+<?php include "footer.php"; ?>

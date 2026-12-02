@@ -103,12 +103,12 @@ LIMIT 10;                      -- höchstens 10 Zeilen
 2. Tabelle erstellen: Name `gaestebuch`, **4** Spalten → *OK*.
 3. Fülle die Spalten so aus:
 
-| Name | Typ | Länge/Werte | Standard | Index | A_I |
-|---|---|---|---|---|---|
-| `id` | INT | | | PRIMARY | ☑️ |
-| `name` | VARCHAR | 50 | | | |
-| `nachricht` | TEXT | | | | |
-| `erstellt_am` | DATETIME | | CURRENT_TIMESTAMP | | |
+| Name          | Typ      | Länge/Werte | Standard          | Index   | A_I |
+| ------------- | -------- | ----------- | ----------------- | ------- | --- |
+| `id`          | INT      |             |                   | PRIMARY | ☑️  |
+| `name`        | VARCHAR  | 50          |                   |         |     |
+| `nachricht`   | TEXT     |             |                   |         |     |
+| `erstellt_am` | DATETIME |             | CURRENT_TIMESTAMP |         |     |
 
    - **A_I** heißt *Auto Increment*: Die Datenbank zählt die `id` bei jedem neuen Eintrag automatisch hoch.
    - **Standard CURRENT_TIMESTAMP**: Wenn kein Datum angegeben wird, trägt die Datenbank automatisch „jetzt“ ein.

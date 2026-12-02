@@ -108,8 +108,11 @@ if ($name === "") {
 
 1. Entferne in `danke.php` **vorübergehend** das `htmlspecialchars(…)` um `$name`.
 2. Gib als Namen ein: `<b>Hallo</b>` → Was passiert?
+	-> Es wird im code übernommen
 3. Gib als Namen ein: `<script>alert("Gehackt!")</script>` → Was passiert?
+	Wird auch einfach Übernommen.
 4. Bau das `htmlspecialchars` wieder ein und probiere es erneut. Was ist der Unterschied? Schau in den Seitenquelltext (`Strg + U`)!
+	Der Befehl wird einfach als Name Genomen ohne ihm irgend eine Wichtigkeit zu geben.
 
 **Was hast du gerade gemacht?** Das nennt man **Cross-Site-Scripting (XSS)**. Stell dir vor, so etwas steht in einem Gästebuch, das **alle** Besucher sehen – dann würde der Code bei jedem Besucher ausgeführt. Echte Angreifer würden statt `alert` z. B. Login-Daten stehlen.
 

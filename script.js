@@ -8,6 +8,17 @@ const fakten = [
     "Probier doch mall na komm, nur einen Schluck"
 ];
 
+function appendValue(val) {
+    document.getElementById("result").value += val;
+}
+function clearDisplay() {
+    document.getElementById("result").value = "";
+}
+function calculateResult() {
+    let exp = document.getElementById("result").value;
+    document.getElementById("result").value = eval(exp);
+}
+
 const faktText = document.getElementById("fakt");
 const faktButton = document.getElementById("fakt-button");
 

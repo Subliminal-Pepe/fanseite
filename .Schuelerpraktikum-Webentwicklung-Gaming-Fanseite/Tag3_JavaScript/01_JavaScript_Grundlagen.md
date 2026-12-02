@@ -6,6 +6,7 @@
 
 - Was ist der Unterschied zwischen `.karte` und `#karte` in CSS?
 - Wofür braucht man `display: flex`?
+	-> `display flex` ist für die Bedienbarkeit am Handy wichtig, da durch dieses Attribut das ausgewählte Element die Funktion kriegt sich anzupassen.
 
 ## Worum geht's?
 
@@ -137,6 +138,7 @@ sequenceDiagram
 Löse diese Aufgaben in der Browser-Konsole. Schreib die Lösungen (den Code) ins Lerntagebuch.
 
 1. Lege eine Variable `alter` mit deinem Alter an. Berechne, wie alt du in 10 Jahren bist.
+	Das terminal sagt in 10 Jahren bin ich 27:
 2. Lege eine Variable `punkte` an. Schreib ein `if`, das „Neuer Rekord!“ ausgibt, wenn `punkte` größer als 100 ist, und sonst „Weiter üben!“. Teste mit verschiedenen Werten.
 3. Lege ein Array mit 5 Spielen an. Gib das **dritte** Spiel aus. Wie viele Spiele sind im Array?
 4. Schreibe eine `for`-Schleife, die von 10 bis 1 rückwärts zählt und am Ende „Start! 🚀“ ausgibt.
