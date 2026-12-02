@@ -1,12 +1,12 @@
 let clicks = 0;
 
-const button = document.getElementById("img-button");
-const score = document.getElementById("trink-score");
+const moveX = gsap.quickTo(text, "--x", { duration: 0.4, ease: "power3.out" });
+const moveY = gsap.quickTo(text, "--y", { duration: 0.4, ease: "power3.out" });
 
-if (button && score) {
-    button.addEventListener("click", function () {
-        clicks++;
-        score.textContent = clicks;
-        score.classList.add("visible");
-    });
+function updateShadow(event) {
+    if (!text || typeof gsap === "undefined") return;
+    const x = Math.round((event.pageX * range) / window.innerWidth - range / 2);
+    const y = Math.round((event.pageY * range) / window.innerHeight - range / 2);
+    moveX(x);
+    moveY(y);
 }
