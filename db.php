@@ -1,13 +1,12 @@
 <?php
-// db.php – Verbindung zur Datenbank
-$host     = "localhost";
-$datenbank = "fanseite";
-$benutzer = "root";
-$passwort = "";          // bei XAMPP standardmäßig leer
-
+// Verbindung zur MariaDB-Datenbank im Docker-Netzwerk
 $pdo = new PDO(
-    "mysql:host=$host;dbname=$datenbank;charset=utf8mb4",
-    $benutzer,
-    $passwort
+    'mysql:host=database;dbname=website;charset=utf8mb4',
+    'website',
+    'vRcDGwzPxA9AuVtZ35nsDAr3DE*!2MdH1nW$pGB38XG9btjYJJwNj3j@%2WmP7U5',
+    [
+        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC
+    ]
 );
-$pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+?>

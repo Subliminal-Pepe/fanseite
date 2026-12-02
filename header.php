@@ -1,19 +1,17 @@
 <?php
-// db.php – Verbindung zur Datenbank
-$host     = "localhost";
-$datenbank = "Spezibank";
-$benutzer = "root";
-$passwort = "";          // bei XAMPP standardmäßig leer
-
-$pdo = new PDO(
-    "mysql:host=$host;dbname=$datenbank;charset=utf8mb4",
-    $benutzer,
-    $passwort
-);
-$pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);?>
+// $pdo = new PDO(
+//     'mysql:host=127.0.0.1;dbname=website;charset=utf8mb4',
+//     'root',
+//     '',
+//     [
+//         PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+//         PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC
+//     ]
+// );
+// $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);?>
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 
 
 <head>
@@ -53,8 +51,8 @@ $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);?>
                 Die Geschichte
             </a>
 
-            <a href="extras.php" class="<?= basename($_SERVER["PHP_SELF"]) == "extras.php" ? "active" : "" ?>">
+            <!-- <a href="extras.php" class="<?= basename($_SERVER["PHP_SELF"]) == "extras.php" ? "active" : "" ?>">
                 Extras
-            </a>
+            </a> -->
 
         </nav>
